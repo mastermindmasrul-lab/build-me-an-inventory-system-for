@@ -4,5 +4,18 @@
   "createdAt": "2026-12-02T12:37:24.538Z",
   "filename": "5dc8b323-d142-4b65-b884-b3c22199d76d.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "3c115ddf-7e8e-445a-b351-f9de58f03315",
+      "role": "user",
+      "content": "build me an inventory system for spare parts",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T12:38:00.358Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
